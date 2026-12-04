@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Swift build output
+.build/
+build/
+*.dmg
+
+# Arsip & cadangan lokal
+*.zip
+.backup/
+
+# Salinan duplikat proyek
+/NotchIsland/
+
+# Windows (.NET) build output
+Windows/NotchIslandWin/bin/
+Windows/NotchIslandWin/obj/
